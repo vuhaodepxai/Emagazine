@@ -9,7 +9,7 @@ E-magazine tiếng Việt về hành trình âm nhạc của MONO từ *Waiting 
 - [Mở bản thiết kế Figma](https://www.figma.com/design/L6doYgqdWoTC7jkZ4HzuXL/MONO)
 - [Xem prototype trên máy tính](https://www.figma.com/proto/L6doYgqdWoTC7jkZ4HzuXL/MONO?node-id=4-2&starting-point-node-id=4%3A2)
 - [Xem prototype trên điện thoại](https://www.figma.com/proto/L6doYgqdWoTC7jkZ4HzuXL/MONO?node-id=4-668&starting-point-node-id=4%3A668)
-
+- Link xem web (emagazine.vuhao.ggff.net)
 ## Các tệp chính
 
 | Tệp | Nội dung |
